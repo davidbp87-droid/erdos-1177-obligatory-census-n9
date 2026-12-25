@@ -1,0 +1,1 @@
+clean-copy run.sh PASS (2026-12-25, fresh copy in /tmp, binaries removed first; census+canonical+census_alt diffs clean, verify.py and alt_verify.py PASS, 3m26s wall nice -n 10)

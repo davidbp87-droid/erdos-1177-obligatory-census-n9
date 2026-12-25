@@ -1,0 +1,10 @@
+n=0 linear_labeled=1 obligatory_labeled=1 by_m: m0=1
+n=1 linear_labeled=1 obligatory_labeled=1 by_m: m0=1
+n=2 linear_labeled=1 obligatory_labeled=1 by_m: m0=1
+n=3 linear_labeled=2 obligatory_labeled=2 by_m: m0=1 m1=1
+n=4 linear_labeled=5 obligatory_labeled=5 by_m: m0=1 m1=4
+n=5 linear_labeled=26 obligatory_labeled=26 by_m: m0=1 m1=10 m2=15
+n=6 linear_labeled=271 obligatory_labeled=121 by_m: m0=1 m1=20 m2=100
+n=7 linear_labeled=5596 obligatory_labeled=1156 by_m: m0=1 m1=35 m2=385 m3=735
+n=8 linear_labeled=231577 obligatory_labeled=12937 by_m: m0=1 m1=56 m2=1120 m3=6720 m4=5040
+n=9 linear_labeled=21286940 obligatory_labeled=159020 by_m: m0=1 m1=84 m2=2730 m3=34300 m4=121905

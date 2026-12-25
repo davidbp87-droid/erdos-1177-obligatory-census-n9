@@ -1,0 +1,11 @@
+controls PASS
+verify recount n=0: 1 (expected 1)
+verify recount n=1: 1 (expected 1)
+verify recount n=2: 1 (expected 1)
+verify recount n=3: 2 (expected 2)
+verify recount n=4: 5 (expected 5)
+verify recount n=5: 26 (expected 26)
+verify recount n=6: 121 (expected 121)
+verify recount n=7: 1156 (expected 1156)
+reps: Counter({8: 8, 7: 6, 6: 4, 5: 3, 3: 2, 4: 2, 0: 1, 1: 1, 2: 1})
+verify.py PASS

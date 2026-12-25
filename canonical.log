@@ -1,0 +1,10 @@
+n=0 labelled=1 unlabelled=1 by_m={0: 1}
+n=1 labelled=1 unlabelled=1 by_m={0: 1}
+n=2 labelled=1 unlabelled=1 by_m={0: 1}
+n=3 labelled=2 unlabelled=2 by_m={0: 1, 1: 1}
+n=4 labelled=5 unlabelled=2 by_m={0: 1, 1: 1}
+n=5 labelled=26 unlabelled=3 by_m={0: 1, 1: 1, 2: 1}
+n=6 labelled=121 unlabelled=4 by_m={0: 1, 1: 1, 2: 2}
+n=7 labelled=1156 unlabelled=6 by_m={0: 1, 1: 1, 2: 2, 3: 2}
+n=8 labelled=12937 unlabelled=8 by_m={0: 1, 1: 1, 2: 2, 3: 3, 4: 1}
+canonical.py PASS

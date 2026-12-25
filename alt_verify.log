@@ -1,0 +1,8 @@
+alt n=0: obligatory_labelled=1 unlabelled_all=1 (OEIS A000665 1)
+alt n=1: obligatory_labelled=1 unlabelled_all=1 (OEIS A000665 1)
+alt n=2: obligatory_labelled=1 unlabelled_all=1 (OEIS A000665 1)
+alt n=3: obligatory_labelled=2 unlabelled_all=2 (OEIS A000665 2)
+alt n=4: obligatory_labelled=5 unlabelled_all=5 (OEIS A000665 5)
+alt n=5: obligatory_labelled=26 unlabelled_all=34 (OEIS A000665 34)
+alt n=6: obligatory_labelled=121 unlabelled_all=skipped (OEIS A000665 2136)
+alt_verify.py PASS
